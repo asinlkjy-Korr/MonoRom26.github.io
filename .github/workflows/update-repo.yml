@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   build-packages:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latestw
 
     steps:
       - name: Checkout repository
